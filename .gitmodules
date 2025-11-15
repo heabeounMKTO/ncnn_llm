@@ -1,0 +1,7 @@
+[submodule "3rdparty/ncnn"]
+  path = 3rdparty/ncnn
+  url = https://github.com/Tencent/ncnn
+
+[submodule "3rdparty/opencv"]
+	path = 3rdparty/opencv
+	url = https://github.com/opencv/opencv
